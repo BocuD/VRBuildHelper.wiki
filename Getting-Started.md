@@ -1,0 +1,4 @@
+# Getting Started
+To start using VR Build Helper, import the latest Unity Package from the releases section. To open the main window, use the [Window/VR Build Helper] menu item. From here you will be presented with the branch list. 
+## Creating your first branch
+Branches are the main objects everything else in VR Build Helper use to manage data, and contain settings and information about your world. You can use branches to quickly switch between setting presets without manually making changes in your world, for example to quickly switch between a release or test build. To create a new branch, click the '+' button on the branch list. You will then be asked to name the branch and (optionally) provide a blueprint ID if you want to link it to an existing world.
