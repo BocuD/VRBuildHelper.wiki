@@ -11,4 +11,4 @@ Branches are the main objects everything else in VR Build Helper use to manage d
 
 From here you can modify basic world information, like your world name, description or capacity. Anything you change in here can be applied immediately (as long as the blueprint id for your branch is set), or will be applied automatically the next time you upload your world from this branch.
 
-### [Next page: GameObject Overrides](https://something.something/)
+### [Next page: GameObject Overrides](https://github.com/BocuD/VRBuildHelper/wiki/GameObject-Overrides)
