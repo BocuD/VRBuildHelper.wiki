@@ -9,3 +9,5 @@
 [Build Tracking](https://github.com/BocuD/VRBuildHelper/wiki/Build-Tracking)
 
 [Build Options](https://github.com/BocuD/VRBuildHelper/wiki/Build-Options)
+
+[Runtime World Creation Changes](https://github.com/BocuD/VRBuildHelper/wiki/Runtime-World-Creation-Changes)
