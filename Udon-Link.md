@@ -29,4 +29,4 @@ This is a pretty simple function that lets you automatically print build informa
 
 ![image](https://user-images.githubusercontent.com/24632962/156276549-2411ad9c-38cb-487c-9b92-2c785071e20b.png)
 
-### [Next page: Build Tracking](https://github.com/BocuD/VRBuildHelper/wiki/GameObject-Overrides)
+### [Next page: Build Tracking](https://github.com/BocuD/VRBuildHelper/wiki/Build-Tracking)
