@@ -9,7 +9,7 @@ Properties that can currently be edited:
 - Tags
 - Image
 
-![image](https://user-images.githubusercontent.com/24632962/162556877-cc73c077-8957-4459-9990-2e9226787cdb.png)
+![image](https://user-images.githubusercontent.com/24632962/162557008-d23d2e9b-ac79-4b88-bee2-87ac26952049.png)
 
 **Editing visibility**
 From the VRChat World Editor you can also publish your world to Community Labs, or make it private again. These options work the same as the VRChat SDK equivalents, and come with the same limitations (a max of one community labs submission per week).
